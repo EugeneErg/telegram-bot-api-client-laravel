@@ -1,0 +1,19 @@
+{
+    "source": {
+        "directories": ["src"]
+    },
+    "phpUnit": {
+        "configDir": "."
+    },
+    "logs": {
+        "text": "infection.log",
+        "summary": "infection-summary.log",
+        "github": true
+    },
+    "mutators": {
+        "@default": true
+    },
+    // Every mutant must be killed; ignore a proven-equivalent one explicitly above instead of lowering these.
+    "minMsi": 100,
+    "minCoveredMsi": 100
+}
