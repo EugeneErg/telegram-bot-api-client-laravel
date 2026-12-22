@@ -2,7 +2,7 @@
 
 Интеграция [eugeneerg/telegram-bot-api-client](https://github.com/EugeneErg/TelegramBotApiClient), полностью типизированного клиента Telegram Bot API, с [Laravel](https://laravel.com): бот как сервис, обновления как события Laravel, маршрут для вебхука и Artisan-команды.
 
-[English version](README.md) · [Документация](https://eugeneerg.github.io/telegram-bot-api-client-docs/)
+[English version](README.md) · [Документация](https://eugeneerg.github.io/docs/telegram/)
 
 ## Установка
 
