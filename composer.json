@@ -20,7 +20,7 @@
     "support": {
         "issues": "https://github.com/EugeneErg/telegram-bot-api-client-laravel/issues",
         "source": "https://github.com/EugeneErg/telegram-bot-api-client-laravel",
-        "docs": "https://eugeneerg.github.io/telegram-bot-api-client-docs/"
+        "docs": "https://eugeneerg.github.io/docs/telegram/"
     },
     "require": {
         "php": "^8.2",
